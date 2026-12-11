@@ -27,7 +27,7 @@ Este README também está em [inglês](README.md).
    python app.py --demo
    ```
    No Windows, basta dar duplo clique em `DEMONSTRACAO.bat`: ele abre o navegador sozinho, na porta 5001.
-2. Abra `http://localhost:5000` e clique em **Entrar como administrador**.
+2. Abra `http://localhost:5000` (o `.bat` já abriu `http://localhost:5001` sozinho) e clique em **Entrar como administrador**.
 3. Na visão geral, abra um documento em **Atenção urgente**, renove e veja a
    linha mudar de lugar e o histórico registrar quem fez.
 4. Em **Relatório**, escolha "Vencidos e a renovar" e use **Imprimir ou salvar PDF**.
