@@ -28,7 +28,7 @@ This README is also available in [Portuguese](README.pt-br.md).
    python app.py --demo
    ```
    On Windows, just double-click `DEMONSTRACAO.bat`: it opens the browser by itself, on port 5001.
-2. Open `http://localhost:5000` and click **Entrar como administrador** (sign in as admin).
+2. Open `http://localhost:5000` (the `.bat` already opened `http://localhost:5001` for you) and click **Entrar como administrador** (sign in as admin).
 3. On the overview, open a document under **Atenção urgente**, renew it, and
    watch the row move and the history record who did it.
 4. In **Relatório**, pick "Vencidos e a renovar" and use **Imprimir ou salvar PDF**.
